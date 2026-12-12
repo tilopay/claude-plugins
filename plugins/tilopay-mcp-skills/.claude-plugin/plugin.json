@@ -1,22 +1,23 @@
 {
   "name": "tilopay-mcp-skills",
-  "version": "1.0.1",
-  "description": "Skills para operar un comercio Tilopay desde un agente de IA con el MCP de Tilopay: cierre de caja, cobrar por WhatsApp, rechazos y recuperación, conciliación mensual, CFO de bolsillo y catálogo.",
+  "version": "1.1.0",
+  "description": "Skills para operar un comercio Tilopay con el MCP de Tilopay (mcp.tilopay.com). Las herramientas del servidor consultan ventas, liquidaciones y suscripciones y, siempre con confirmación del comercio, envían enlaces de pago y comprobantes, cobran tarjetas guardadas, emiten facturas electrónicas, borran productos, enlaces y contactos, y gestionan accesos del equipo.",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "author": {
     "name": "Tilopay",
-    "email": "soporte@tilopay.com"
-  },
-  "mcpServers": {
-  "tilopay": { "type": "http", "url": "https://mcp.tilopay.com/mcp" }
+    "email": "soporte@tilopay.com",
+    "url": "https://tilopay.com"
   },
   "homepage": "https://tilopay.com/developers/agentes/mcp/skills",
+  "repository": "https://github.com/tilopay/claude-plugins",
   "keywords": [
     "tilopay",
     "mcp",
     "pagos",
     "costa-rica",
-    "comercio"
+    "comercio",
+    "enlaces-de-pago",
+    "suscripciones"
   ]
 }

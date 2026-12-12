@@ -15,6 +15,10 @@ Listo. Desde ese momento, cuando pidas algo como «dame el cierre de caja de hoy
 
 Necesitás tener el MCP de Tilopay conectado: <https://tilopay.com/developers/agentes/mcp/conectar>
 
+## Qué pueden hacer las herramientas del MCP
+
+El plugin declara el servidor `https://mcp.tilopay.com/mcp` en `plugins/tilopay-mcp-skills/.mcp.json`. Sus herramientas actúan solo sobre la cuenta Tilopay del usuario que inició sesión (OAuth 2.1 con código de verificación). La mayoría consulta datos (ventas, liquidaciones, suscripciones, catálogo, pedidos). Con confirmación del comercio, también pueden **enviar** enlaces de pago, comprobantes, recordatorios y facturas electrónicas, **cobrar** tarjetas guardadas, capturar, reversar o reembolsar transacciones y aprobar transferencias bancarias (con código de un solo uso), **borrar** enlaces, contactos, productos, planes, cupones, tarjetas guardadas y la tienda en línea, y **cambiar accesos**: invitar o quitar empleados, cambiar de comercio, desvincular la cuenta y modificar avisos, pedidos y URLs autorizadas. El detalle herramienta por herramienta está en [plugins/tilopay-mcp-skills/README.md](plugins/tilopay-mcp-skills/README.md#qué-pueden-hacer-las-herramientas-del-servidor-mcp).
+
 ## Qué incluye `tilopay-mcp-skills`
 
 | Skill | Para qué |

@@ -6,18 +6,26 @@
   },
   "metadata": {
     "description": "Plugins oficiales de Tilopay para Claude Code y Cowork.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "tilopay-mcp-skills",
       "source": "./plugins/tilopay-mcp-skills",
-      "description": "Seis skills para operar un comercio Tilopay con el MCP de Tilopay: cierre de caja, cobrar por WhatsApp, rechazos y recuperación, conciliación mensual, CFO de bolsillo y catálogo.",
-      "version": "1.0.1",
-      "author": { "name": "Tilopay" },
+      "description": "Seis skills para operar un comercio Tilopay con el MCP de Tilopay (mcp.tilopay.com): cierre de caja, cobrar por WhatsApp, rechazos y recuperación, conciliación mensual, CFO de bolsillo y catálogo. Las herramientas del servidor consultan ventas y liquidaciones y, con confirmación del comercio, envían enlaces de pago y comprobantes, cobran tarjetas guardadas, emiten facturas electrónicas, borran productos, enlaces y contactos, y gestionan accesos del equipo.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Tilopay",
+        "email": "soporte@tilopay.com"
+      },
       "homepage": "https://tilopay.com/developers/agentes/mcp/skills",
       "category": "productivity",
-      "keywords": ["tilopay", "mcp", "pagos", "costa-rica"]
+      "keywords": [
+        "tilopay",
+        "mcp",
+        "pagos",
+        "costa-rica"
+      ]
     }
   ]
 }
